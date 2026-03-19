@@ -1,0 +1,5 @@
+{
+  "name": "Jarvis Lite",
+  "description": "A voice-activated virtual assistant with speech recognition and synthesis, featuring a futuristic holographic interface.",
+  "requestFramePermissions": ["microphone"]
+}
